@@ -220,7 +220,7 @@ tn_matches_any() {
         pattern="${pattern# }"
         pattern="${pattern% }"
         [[ -z "$pattern" ]] && continue
-        if printf '%s\n' "$value" | grep -Eq "^${pattern}\$"; then
+        if grep -Eq "^${pattern}\$" <<<"$value"; then
             return 0
         fi
     done
