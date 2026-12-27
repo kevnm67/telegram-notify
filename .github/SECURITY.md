@@ -3,8 +3,10 @@
 ## Reporting a vulnerability
 
 Please do **not** open a public issue for security problems. Report it through
-GitHub private vulnerability reporting: [Report a vulnerability](https://github.com/kevnm67/telegram-notify/security/advisories/new).
-Include a description, reproduction steps and the orb version affected. You will get an acknowledgement within 72 hours and a fix
+GitHub private vulnerability reporting: [Report a
+vulnerability](https://github.com/kevnm67/telegram-notify/security/advisories/new).
+Include a description, reproduction steps and the orb version affected. You will
+get an acknowledgement within 72 hours and a fix
 or mitigation plan within 14 days for confirmed issues.
 
 ## Supported versions
